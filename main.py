@@ -28,7 +28,7 @@ video = cv2.VideoCapture("yt1z.net - 4K Space Star scene - Free M.G Stock Footag
 
 gameDisplay = pygame.display.set_mode((display_width,display_height))
 
-pygame.display.set_caption("Shak's Big Race")
+pygame.display.set_caption("Shak's Big Race!")
 
 clock = pygame.time.Clock()
 
